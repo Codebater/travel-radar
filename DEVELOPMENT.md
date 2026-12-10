@@ -39,10 +39,10 @@ There is **no build step**. TypeScript runs directly through `tsx`.
 npm install
 ```
 
-`.npmrc` sets `legacy-peer-deps=true`. Without it npm aborts with `ERESOLVE`:
-`vite-plugin-watch-and-run@1.8.x` wants `vite >= 5` while the project pins
-`vite ^4.3.9`. Both are legacy dev dependencies that nothing in the live search
-path uses; the pin is kept only so the lockfile resolves reproducibly.
+`.npmrc` sets `legacy-peer-deps=true`. It was added for a vite 4 pin that
+conflicted with `vite-plugin-watch-and-run`; both packages are gone, along with
+the rest of the inherited AwardWiz dependencies. The setting stays only because
+the lockfile was generated with it.
 
 Optional — the Python search sources:
 
