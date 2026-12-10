@@ -9,6 +9,6 @@ export default defineConfig({
     // better-sqlite3 is a native addon and segfaults when worker threads are
     // torn down while database handles are still finalising. Child processes
     // shut down cleanly.
-    threads: false,
+    pool: "forks",
   },
 })
